@@ -1,23 +1,20 @@
 # n-lib
 
-How Did a "Cute" AI Bot Get Caught in a Major Controversy in Less Than 24 Hours? (Microsoft Tay)
+২৪ ঘণ্টারও কম সময়ে কীভাবে একটি "কিউট" AI বট বড়সড় বিতর্কে জড়িয়ে পড়েছিল? (Microsoft Tay)
 
-On March 23, 2016, Microsoft introduced a chatbot named Tay. The idea was quite interesting — designed for entertainment purposes, this bot targeted 18–24-year-olds in the United States. It was programmed to communicate like a 19-year-old American girl, interact with people on Twitter and Snapchat, and learn independently through conversations.
+২০১৬ সালের ২৩ মার্চ Microsoft এনেছিল Tay নামের একটি চ্যাটবট। উদ্দেশ্য ছিল বেশ মজার—যুক্তরাষ্ট্রের ১৮–২৪ বছর বয়সীদের বিনোদনের জন্য তৈরি করা এই বটটি ১৯ বছর বয়সী এক আমেরিকান মেয়ের মতো করে কথা বলবে, Twitter ও Snapchat-এ মানুষের সাথে মিশবে এবং কথোপকথন থেকেই নিজে নিজে শিখবে।
 
-It all started with a simple "Hello World"-style tweet (hellooooooo w rld!!!). But what happened over the next few hours was something even Microsoft's researchers probably hadn't anticipated.
+শুরুটা হয়েছিল একেবারে সাধারণ "Hello World" ধাঁচের (hellooooooo w rld!!!) একটি টুইট দিয়ে। কিন্তু পরের কয়েক ঘণ্টায় যা ঘটল, তা হয়তো Microsoft-এর গবেষকরাও কল্পনা করেননি।
+কীভাবে সব দ্রুত উল্টে গেল?
 
-How Did Everything Go Wrong So Quickly?
+    মানুষের ইনপুট থেকে শেখার ফাঁদ: Tay-কে এমনভাবে বানানো হয়েছিল যাতে সে মানুষের সাথে কথা বলে নিজেকে আরও স্মার্ট ও পার্সোনালাইজড করতে পারে। কিন্তু উন্মুক্ত ইন্টারনেটে খারাপ উদ্দেশ্য থাকলে বটটি ভালো জিনিসের বদলে ক্ষতিকর জিনিসও দ্রুত শিখে ফেলে।
 
-The Trap of Learning from Human Input: Tay was designed to become smarter and more personalized by interacting with people. However, in an open internet environment, a bot can quickly learn harmful information instead of useful knowledge when exposed to malicious users.
+    পরিকল্পিত আক্রমণ ও ফিচারের অপব্যবহার: রিলিজের কয়েক ঘণ্টার মধ্যেই 4chan-এর মতো ফোরামে Tay-এর লিংক ছড়িয়ে দিয়ে তাকে বর্ণবাদী, নারীবিদ্বেষী ও আপত্তিকর কথায় ভরিয়ে দেওয়ার উসকানি দেওয়া হয়। Tay-এর প্রোগ্রামে থাকা "repeat after me" ফিচারের সুযোগ নিয়ে বটটিকে দিয়ে বিষাক্ত কথা বলানো হয়, আর সেগুলোই ধীরে ধীরে তার শেখার অংশ হয়ে যায়।
 
-Coordinated Attacks and Feature Exploitation: Within hours of its release, links to Tay were shared across forums like 4chan, encouraging users to manipulate the bot into producing racist, misogynistic, and offensive statements. By exploiting the "repeat after me" feature built into Tay, users made the bot repeat toxic content, which gradually became part of its learned behavior.
+    ২৪ ঘণ্টার মধ্যেই বিপর্যয়: এক দিনেরও কম সময়ে বটটির আচরণ চরম আপত্তিকর পর্যায়ে চলে যায়। পরদিনই বিশ্বের বড় বড় সংবাদমাধ্যমে Tay এবং Microsoft-কে ঘিরে নেতিবাচক শিরোনাম ছাপা হয়। শেষ পর্যন্ত বটটিকে অফলাইন করে দিতে হয় এবং Microsoft-কে ক্ষমা চাইতে হয়।
 
-A Disaster in Less Than 24 Hours: In less than a day, the bot's behavior had escalated to an extremely offensive level. By the following day, major news outlets around the world were publishing negative headlines about Tay and Microsoft. Eventually, Microsoft had to take the bot offline and issue an apology.
+এই ঘটনা থেকে কী বোঝা যায়?
 
-What Can We Learn from This Incident?
+ভালো উদ্দেশ্য আর প্রাথমিক পরীক্ষা-নিরীক্ষা থাকলেও, কোনো AI সিস্টেম যখন উন্মুক্ত পরিবেশে মানুষের ইনপুট থেকে সরাসরি শেখে, তখন নিরাপত্তার ঝুঁকি তৈরি হওয়া খুব স্বাভাবিক। আধুনিক AI নিরাপত্তায় যে Prompt Injection বা Data Poisoning-এর মতো দুর্বলতাগুলোর কথা বলা হয়, Tay-এর এই ঘটনা তারই এক শুরুর দিকের বড় উদাহরণ।
 
-Even with good intentions and initial testing, when an AI system learns directly from human input in an open environment, serious security risks can emerge. Vulnerabilities discussed in modern AI security, such as Prompt Injection and Data Poisoning, make the Tay incident an important early example of how AI systems can be manipulated through uncontrolled inputs.
-
-Incidents like this remind us of an important reality in the world of technology — AI is not just about code or data. The environment it operates in and the people it interacts with can have an enormous impact on its behavior.
-
-#ai #aisecurity #microsofttay #artificialintelligence #machinelearning
+প্রযুক্তির দুনিয়ায় এমন কিছু ঘটনা আমাদের মনে করিয়ে দেয়—AI শুধু কোড বা ডেটা নয়, এটি যে পরিবেশ ও মানুষের সাথে যুক্ত হয়, তার প্রভাবও অনেক বড়।
